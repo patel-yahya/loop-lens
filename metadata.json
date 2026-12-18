@@ -1,0 +1,8 @@
+{
+  "name": "Loop Lens",
+  "description": "See Beyond the Fine Print. A financial transparency platform that reveals true loan APR, insurance claim-risk clauses, and hidden online cart charges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

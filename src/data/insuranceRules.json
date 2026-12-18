@@ -1,0 +1,502 @@
+[
+  {
+    "id": "ped_waiting",
+    "category": "waiting_period",
+    "categoryLabels": {
+      "en": "Waiting Period",
+      "hi": "प्रतीक्षा अवधि",
+      "gu": "રાહ જોવાનો સમયગાળો"
+    },
+    "title": {
+      "en": "Pre-Existing Disease Waiting Period",
+      "hi": "पहले से मौजूद बीमारी की प्रतीक्षा अवधि",
+      "gu": "અગાઉથી રહેલા રોગ માટે રાહ જોવાનો સમયગાળો"
+    },
+    "weight": 8,
+    "severity": "high",
+    "patterns": [
+      "pre[-\\s]?existing\\s+(?:disease|condition|illness|ailment)s?[^.]{0,140}?(?:\\d+\\s*(?:months?|years?)|waiting\\s+period|excluded)",
+      "waiting\\s+period\\s+of\\s+(?:\\d+|twenty[-\\s]?four|thirty[-\\s]?six|forty[-\\s]?eight)\\s*(?:months?|years?)[^.]{0,120}?pre[-\\s]?existing"
+    ],
+    "keywords": ["pre-existing", "waiting period", "PED"],
+    "explanation": {
+      "en": "Any illness, injury, or medical condition diagnosed or treated before buying the policy will not be covered until the stated continuous waiting period (commonly 24 to 48 months) is completed.",
+      "hi": "पॉलिसी खरीदने से पहले से मौजूद किसी भी बीमारी या इलाज का खर्च तय प्रतीक्षा अवधि (आमतौर पर 24 से 48 महीने) पूरी होने तक कवर नहीं किया जाएगा।",
+      "gu": "પોલિસી ખરીદતા પહેલાથી રહેલા કોઈપણ રોગ કે સારવારનો ખર્ચ નક્કી કરેલ રાહ જોવાનો સમયગાળો (સામાન્ય રીતે 24 થી 48 મહિના) પૂર્ણ થાય ત્યાં સુધી કવર થશે નહીં."
+    },
+    "claimImpact": {
+      "en": "Claims linked directly or indirectly to a prior condition during this period are rejected in full, and policyholders must pay hospital bills out of pocket.",
+      "hi": "इस अवधि के दौरान पुरानी बीमारी से जुड़े सीधे या अप्रत्यक्ष क्लेम पूरी तरह खारिज हो सकते हैं और पूरा बिल खुद भरना पड़ता है।",
+      "gu": "આ સમયગાળા દરમિયાન જૂના રોગ સાથે સીધા કે આડકતરા જોડાયેલા ક્લેમ સંપૂર્ણપણે નકારી શકાય છે અને આખું બિલ જાતે ચૂકવવું પડે છે."
+    },
+    "recommendation": {
+      "en": "Confirm the exact end date of the waiting period, verify how prior continuous coverage affects portability credit, and check whether a shorter waiting period rider is available.",
+      "hi": "प्रतीक्षा अवधि खत्म होने की सटीक तारीख लिखवा लें और पूछें कि क्या कम प्रतीक्षा अवधि वाला विकल्प उपलब्ध है।",
+      "gu": "રાહ જોવાનો સમયગાળો ક્યારે પૂરો થશે તેની ચોક્કસ તારીખ જાણી લો અને ઓછા સમયગાળાનો વિકલ્પ ઉપલબ્ધ છે કે નહીં તે તપાસો."
+    },
+    "questionToAsk": {
+      "en": "Exactly which declared health conditions fall under this waiting period, and when does coverage begin for each?",
+      "hi": "मेरी कौन-कौन सी घोषित बीमारियाँ इस प्रतीक्षा अवधि में आती हैं और हर एक का कवर किस तारीख से शुरू होगा?",
+      "gu": "મારા કયા જાહેર કરેલા રોગો આ રાહ જોવાના સમયગાળામાં આવે છે અને દરેકનું કવર કઈ તારીખથી શરૂ થશે?"
+    }
+  },
+  {
+    "id": "room_rent_cap",
+    "category": "room_rent",
+    "categoryLabels": {
+      "en": "Room Rent Limit",
+      "hi": "कमरे के किराए की सीमा",
+      "gu": "રૂમ ભાડાની મર્યાદા"
+    },
+    "title": {
+      "en": "Room Rent & ICU Daily Cap",
+      "hi": "कमरे के किराए और आईसीयू की दैनिक सीमा",
+      "gu": "રૂમ ભાડા અને ICU ની દૈનિક મર્યાદા"
+    },
+    "weight": 8,
+    "severity": "high",
+    "patterns": [
+      "room\\s+rent[^.]{0,120}?(?:capped|limited|restricted|up\\s+to|maximum|not\\s+exceed|1%|2%|\\d+%\\s+of\\s+(?:the\\s+)?sum\\s+insured|rs\\.?\\s*[\\d,]+|₹\\s*[\\d,]+|single\\s+(?:private|standard)\\s+(?:ac\\s+)?room)",
+      "icu\\s+charges?[^.]{0,100}?(?:capped|limited|up\\s+to|2%|\\d+%\\s+of\\s+(?:the\\s+)?sum\\s+insured)"
+    ],
+    "keywords": ["room rent", "sum insured per day", "ICU cap"],
+    "explanation": {
+      "en": "The insurer sets a daily ceiling on the hospital room type or rent (for example, 1% of sum insured per day). Choosing a room above this ceiling increases your out-of-pocket cost.",
+      "hi": "बीमा कंपनी अस्पताल के कमरे के रोज़ाना किराए पर सीमा लगाती है (जैसे कुल बीमित राशि का 1%)। इससे महंगा कमरा लेने पर अतिरिक्त खर्च आपको देना होगा।",
+      "gu": "વીમા કંપની હોસ્પિટલના રૂમના દૈનિક ભાડા પર મર્યાદા મૂકે છે (જેમ કે કુલ વીમા રકમના 1%). આનાથી મોંઘો રૂમ લેવા પર વધારાનો ખર્ચ તમારે ચૂકવવો પડશે."
+    },
+    "claimImpact": {
+      "en": "In metro hospitals where private rooms often cost ₹8,000–₹15,000 per day, a 1% cap on a ₹5,00,000 policy (₹5,000/day) leaves a steep shortfall—and often triggers proportionate cuts across the entire bill.",
+      "hi": "बड़े शहरों के अस्पतालों में कमरा महंगा होने पर ₹5,00,000 पॉलिसी पर 1% (₹5,000/दिन) की सीमा कम पड़ती है और बाकी बिल में भी कटौती हो सकती है।",
+      "gu": "મોટા શહેરોની હોસ્પિટલોમાં રૂમ ભાડું વધારે હોવાથી ₹5,00,000 પોલિસી પર 1% (₹5,000/દિવસ) ની મર્યાદા ઓછી પડે છે અને અન્ય બિલમાં પણ કાપ આવી શકે છે."
+    },
+    "recommendation": {
+      "en": "Prefer a plan with no room-rent cap (any room category at actuals) or at least a Single Private A/C Room without rupee ceilings.",
+      "hi": "ऐसी पॉलिसी चुनें जिसमें कमरे के किराए की कोई सीमा न हो, या कम से कम सिंगल प्राइवेट एसी रूम पूरी तरह कवर हो।",
+      "gu": "રૂમ ભાડાની કોઈ મર્યાદા વગરની પોલિસી પસંદ કરો, અથવા ઓછામાં ઓછો સિંગલ પ્રાઇવેટ AC રૂમ સંપૂર્ણ કવર થાય તે તપાસો."
+    },
+    "questionToAsk": {
+      "en": "Is there an option or waiver to remove the daily room-rent cap, and which exact hospital room category am I eligible for?",
+      "hi": "क्या कमरे के किराए की सीमा हटाने का विकल्प है, और मुझे किस श्रेणी का कमरा बिना कटौती के मिलेगा?",
+      "gu": "શું રૂમ ભાડાની મર્યાદા દૂર કરવાનો વિકલ્પ છે, અને કઈ શ્રેણીનો રૂમ કોઈ કાપ વગર મળશે?"
+    }
+  },
+  {
+    "id": "proportionate_deduction",
+    "category": "proportionate_deduction",
+    "categoryLabels": {
+      "en": "Proportionate Deduction",
+      "hi": "आनुपातिक कटौती",
+      "gu": "પ્રમાણસર કપાત"
+    },
+    "title": {
+      "en": "Proportionate Deduction Across Associated Bills",
+      "hi": "अन्य अस्पताल खर्चों पर आनुपातिक कटौती",
+      "gu": "અન્ય હોસ્પિટલ ખર્ચ પર પ્રમાણસર કપાત"
+    },
+    "weight": 9,
+    "severity": "high",
+    "patterns": [
+      "proportionate(?:ly)?\\s+(?:deduct|reduc|bear|cut|share|payable|scale|applicable)",
+      "associated\\s+medical\\s+(?:expenses?|charges?)[^.]{0,120}?(?:proportion|same\\s+ratio|eligible\\s+room)",
+      "higher\\s+room\\s+category[^.]{0,140}?(?:proportion|doctor|surgeon|ot|operation\\s+theatre)"
+    ],
+    "keywords": ["proportionate deduction", "associated medical expenses", "higher room category"],
+    "explanation": {
+      "en": "If you occupy a hospital room costlier than your policy's eligible limit, the insurer does not merely deduct the extra room rent—it reduces surgeon fees, doctor visits, diagnostics, and OT charges in the same percentage ratio.",
+      "hi": "यदि आप तय सीमा से महंगा कमरा लेते हैं, तो केवल अतिरिक्त किराया ही नहीं कटता, बल्कि डॉक्टर की फीस, सर्जरी और जांच के बिल में भी उसी अनुपात में कटौती कर दी जाती है।",
+      "gu": "જો તમે નક્કી મર્યાદાથી મોંઘો રૂમ લો છો, તો ફક્ત વધારાનું ભાડું જ નહીં, પરંતુ ડૉક્ટરની ફી, સર્જરી અને ટેસ્ટના બિલમાં પણ એ જ પ્રમાણમાં કાપ મૂકવામાં આવે છે."
+    },
+    "claimImpact": {
+      "en": "Example: If your limit is ₹5,000/day and you pick a ₹10,000/day room, you may have to pay roughly 50% of the entire linked hospital bill—not just the ₹5,000 daily room difference.",
+      "hi": "उदाहरण: ₹5,000 सीमा की जगह ₹10,000 वाला कमरा लेने पर लगभग पूरे संबंधित बिल का 50% हिस्सा खुद भरना पड़ सकता है।",
+      "gu": "ઉદાહરણ: ₹5,000 ની મર્યાદા સામે ₹10,000 નો રૂમ લેવા પર સંબંધિત આખા બિલનો લગભગ 50% ભાગ તમારે જાતે ચૂકવવો પડી શકે છે."
+    },
+    "recommendation": {
+      "en": "Treat proportionate deduction as a high-impact cost multiplier. Before admission, confirm the eligible room tier with the TPA desk, or switch to a policy without proportionate deductions.",
+      "hi": "भर्ती होने से पहले अस्पताल के टीपीए डेस्क से पात्र कमरा श्रेणी की पुष्टि करें, या बिना आनुपातिक कटौती वाली पॉलिसी लें।",
+      "gu": "દાખલ થતા પહેલા હોસ્પિટલના TPA ડેસ્ક પરથી પાત્ર રૂમ શ્રેણીની ખાતરી કરો, અથવા પ્રમાણસર કપાત વગરની પોલિસી પસંદ કરો."
+    },
+    "questionToAsk": {
+      "en": "If I choose a higher room category during an emergency because eligible rooms are full, are proportionate deductions waived?",
+      "hi": "अगर आपात स्थिति में पात्र कमरा खाली न होने पर महंगा कमरा लेना पड़े, तो क्या आनुपातिक कटौती माफ होती है?",
+      "gu": "જો કટોકટીમાં પાત્ર રૂમ ખાલી ન હોવાથી મોંઘો રૂમ લેવો પડે, તો શું પ્રમાણસર કપાત માફ થાય છે?"
+    }
+  },
+  {
+    "id": "copayment",
+    "category": "copayment",
+    "categoryLabels": {
+      "en": "Co-Payment",
+      "hi": "सह-भुगतान (को-पे)",
+      "gu": "સહ-ચુકવણી (કો-પે)"
+    },
+    "title": {
+      "en": "Mandatory Co-Payment Clause",
+      "hi": "अनिवार्य सह-भुगतान (को-पेमेंट) शर्त",
+      "gu": "ફરજિયાત સહ-ચુકવણી (કો-પેમેન્ટ) શરત"
+    },
+    "weight": 7,
+    "severity": "high",
+    "patterns": [
+      "co[-\\s]?pay(?:ment)?\\s+(?:of\\s+)?\\d+%",
+      "\\d+%\\s+co[-\\s]?pay(?:ment)?",
+      "insured\\s+(?:person\\s+)?shall\\s+bear\\s+\\d+%\\s+of\\s+(?:each|every|the)\\s+(?:admissible\\s+)?claim",
+      "mandatory\\s+co[-\\s]?pay(?:ment)?",
+      "zone[-\\s]?based\\s+co[-\\s]?pay(?:ment)?"
+    ],
+    "keywords": ["co-payment", "co-pay", "bear percentage of claim"],
+    "explanation": {
+      "en": "A co-payment requires you to pay a fixed percentage (such as 10%, 20%, or 30%) of every approved claim from your own pocket, even when the claim is within your sum insured.",
+      "hi": "को-पेमेंट का मतलब है कि हर स्वीकृत क्लेम का एक तय प्रतिशत (जैसे 10%, 20% या 30%) आपको अपनी जेब से देना होगा, भले ही बिल आपकी पॉलिसी सीमा के अंदर हो।",
+      "gu": "કો-પેમેન્ટનો અર્થ છે કે દરેક મંજૂર થયેલા ક્લેમની નક્કી ટકાવારી (જેમ કે 10%, 20% કે 30%) તમારે જાતે ચૂકવવી પડશે, ભલે બિલ પોલિસીની મર્યાદામાં હોય."
+    },
+    "claimImpact": {
+      "en": "On a ₹4,00,000 approved hospitalization claim, a 20% co-payment leaves ₹80,000 payable by the policyholder immediately before discharge.",
+      "hi": "₹4,00,000 के स्वीकृत बिल पर 20% को-पे होने से डिस्चार्ज से पहले ₹80,000 खुद भरने पड़ेंगे।",
+      "gu": "₹4,00,000 ના મંજૂર બિલ પર 20% કો-પે હોય તો ડિસ્ચાર્જ પહેલા ₹80,000 તમારે જાતે ભરવા પડશે."
+    },
+    "recommendation": {
+      "en": "Verify whether the co-payment applies to all claims, only above a certain entry age, or only when treated in a higher-cost city zone or non-network hospital.",
+      "hi": "जाँचें कि को-पे हर क्लेम पर लागू है, या सिर्फ किसी विशेष उम्र, शहर ज़ोन या नॉन-नेटवर्क अस्पताल के इलाज पर।",
+      "gu": "તપાસો કે કો-પે દરેક ક્લેમ પર લાગુ પડે છે, કે માત્ર ચોક્કસ ઉંમર, શહેર ઝોન અથવા નોન-નેટવર્ક હોસ્પિટલ માટે જ છે."
+    },
+    "questionToAsk": {
+      "en": "Can this co-payment be removed by paying a slightly higher premium, and does it apply to both cashless and reimbursement claims?",
+      "hi": "क्या थोड़ा अधिक प्रीमियम देकर यह को-पे हटाया जा सकता है, और क्या यह कैशलेस व रीइम्बर्समेंट दोनों पर लागू है?",
+      "gu": "શું થોડું વધારે પ્રીમિયમ ચૂકવીને આ કો-પે દૂર કરી શકાય છે, અને શું તે કેશલેસ અને રિઇમ્બર્સમેન્ટ બંને પર લાગુ પડે છે?"
+    }
+  },
+  {
+    "id": "non_disclosure",
+    "category": "non_disclosure",
+    "categoryLabels": {
+      "en": "Non-Disclosure",
+      "hi": "तथ्य छिपाना",
+      "gu": "માહિતી ન જણાવવી"
+    },
+    "title": {
+      "en": "Non-Disclosure, Misstatement & Policy Forfeiture",
+      "hi": "जानकारी न देने या गलत बयान पर पॉलिसी रद्द होना",
+      "gu": "ખોટી કે અધૂરી માહિતી બદલ પોલિસી રદ થવી"
+    },
+    "weight": 7,
+    "severity": "high",
+    "patterns": [
+      "(?:non[-\\s]?disclosure|misstatement|misrepresentation|suppression|concealment)\\s+of\\s+(?:any\\s+)?material\\s+fact",
+      "policy\\s+shall\\s+be\\s+(?:null\\s+and\\s+)?void[^.]{0,120}?(?:forfeit|premium|non[-\\s]?disclosure|misrepresentation)",
+      "all\\s+premiums?\\s+paid[^.]{0,80}?forfeited"
+    ],
+    "keywords": ["non-disclosure", "material fact", "void", "forfeited"],
+    "explanation": {
+      "en": "If the insurer determines that any relevant medical history, lifestyle habit, or prior diagnosis was omitted or inaccurately stated on the proposal form, it can void the policy and forfeit paid premiums.",
+      "hi": "यदि प्रस्ताव फॉर्म में कोई महत्वपूर्ण स्वास्थ्य जानकारी, पुरानी बीमारी या आदत छूटी या गलत पाई गई, तो कंपनी पॉलिसी रद्द कर सकती है और भरा गया प्रीमियम जब्त हो सकता है।",
+      "gu": "જો પ્રપોઝલ ફોર્મમાં કોઈ મહત્વપૂર્ણ આરોગ્ય માહિતી, જૂનો રોગ કે ટેવ છુપાવવામાં કે ખોટી લખવામાં આવી હોય, તો કંપની પોલિસી રદ કરીને પ્રીમિયમ જપ્ત કરી શકે છે."
+    },
+    "claimImpact": {
+      "en": "Undisclosed hypertension, diabetes, smoking, or past surgeries are among the leading causes of total claim rejection during hospitalization.",
+      "hi": "ब्लड प्रेशर, डायबिटीज, धूम्रपान या पुरानी सर्जरी न बताना क्लेम खारिज होने के सबसे आम कारणों में से है।",
+      "gu": "બ્લડ પ્રેશર, ડાયાબિટીસ, ધૂમ્રપાન કે જૂની સર્જરી જાહેર ન કરવી એ ક્લેમ નકારાવાના મુખ્ય કારણોમાંનું એક છે."
+    },
+    "recommendation": {
+      "en": "Review your filled proposal form copy personally—never leave it solely to an agent—and disclose every past diagnosis, medication, and diagnostic test in writing.",
+      "hi": "अपने प्रस्ताव फॉर्म की कॉपी खुद ध्यान से पढ़ें (सिर्फ एजेंट पर न छोड़ें) और हर पुरानी बीमारी व दवा की लिखित जानकारी दें।",
+      "gu": "તમારા ભરેલા પ્રપોઝલ ફોર્મની નકલ જાતે ચકાસો (ફક્ત એજન્ટ પર આધાર ન રાખો) અને દરેક જૂની બીમારી તથા દવાની લેખિત માહિતી આપો."
+    },
+    "questionToAsk": {
+      "en": "Can I receive a copy of the exact signed proposal form and verify the moratorium period after which non-fraudulent claims cannot be contested?",
+      "hi": "क्या मुझे हस्ताक्षरित प्रस्ताव फॉर्म की प्रति मिल सकती है, और मोरेटोरियम अवधि कितने वर्ष की है?",
+      "gu": "શું મને સહી કરેલા પ્રપોઝલ ફોર્મની નકલ મળી શકે છે, અને મોરેટોરિયમ સમયગાળો કેટલા વર્ષનો છે?"
+    }
+  },
+  {
+    "id": "sub_limits",
+    "category": "sub_limits",
+    "categoryLabels": {
+      "en": "Treatment Sub-Limit",
+      "hi": "इलाज की उप-सीमा",
+      "gu": "સારવારની પેટા-મર્યાદા"
+    },
+    "title": {
+      "en": "Disease & Procedure Sub-Limits",
+      "hi": "विशेष बीमारी और सर्जरी की खर्च सीमा",
+      "gu": "ચોક્કસ રોગ અને સર્જરી પર ખર્ચ મર્યાદા"
+    },
+    "weight": 6,
+    "severity": "moderate",
+    "patterns": [
+      "sub[-\\s]?limit(?:s|ed)?[^.]{0,120}?(?:rs\\.?|₹|\\d+%|cataract|knee|hernia|maternity|modern\\s+treatment|per\\s+eye|per\\s+policy)",
+      "(?:cataract|knee\\s+replacement|joint\\s+replacement|hernia|kidney\\s+stone|appendectomy|maternity|modern\\s+treatment)[^.]{0,120}?(?:capped|limited|maximum|up\\s+to)\\s+(?:rs\\.?\\s*[\\d,]+|₹\\s*[\\d,]+|\\d+%)"
+    ],
+    "keywords": ["sub-limit", "cataract", "capped at", "maximum limit per eye"],
+    "explanation": {
+      "en": "Certain common procedures (such as cataract surgery, joint replacement, or modern robotic treatments) have fixed rupee or percentage caps that are much lower than your overall sum insured.",
+      "hi": "कुछ आम इलाजों (जैसे मोतियाबिंद, घुटना बदलवाना या आधुनिक सर्जरी) के लिए कुल बीमित राशि से बहुत कम की अलग खर्च सीमा तय की गई है।",
+      "gu": "કેટલીક સામાન્ય સારવારો (જેમ કે મોતિયો, ઘૂંટણ બદલાવવા કે આધુનિક સર્જરી) માટે કુલ વીમા રકમ કરતાં ઘણી ઓછી અલગ ખર્ચ મર્યાદા રાખવામાં આવી છે."
+    },
+    "claimImpact": {
+      "en": "Even with a ₹10,00,000 policy, a ₹40,000 per-eye cataract cap forces you to pay the balance if the actual hospital surgery costs ₹85,000.",
+      "hi": "₹10,00,000 की पॉलिसी होने पर भी ₹40,000 प्रति आँख की सीमा होने से ₹85,000 के बिल में ₹45,000 आपको देने पड़ेंगे।",
+      "gu": "₹10,00,000 ની પોલિસી હોવા છતાં ₹40,000 પ્રતિ આંખની મર્યાદા હોય તો ₹85,000 ના બિલમાં ₹45,000 તમારે ચૂકવવા પડશે."
+    },
+    "recommendation": {
+      "en": "Compare the listed sub-limits against real hospital procedure costs in your city before committing.",
+      "hi": "पॉलिसी लेने से पहले इन उप-सीमाओं की तुलना अपने शहर के अस्पतालों के वास्तविक खर्च से करें।",
+      "gu": "પોલિસી લેતા પહેલા આ પેટા-મર્યાદાઓની સરખામણી તમારા શહેરની હોસ્પિટલોના વાસ્તવિક ખર્ચ સાથે કરો."
+    },
+    "questionToAsk": {
+      "en": "Please share the complete schedule of all disease-wise and modern-treatment sub-limits in this plan.",
+      "hi": "कृपया इस प्लान में शामिल सभी बीमारियों और आधुनिक इलाज की उप-सीमाओं की पूरी सूची दें।",
+      "gu": "કૃપા કરીને આ પ્લાનમાં સામેલ તમામ રોગો અને આધુનિક સારવારની પેટા-મર્યાદાઓની સંપૂર્ણ યાદી આપો."
+    }
+  },
+  {
+    "id": "claim_intimation",
+    "category": "claim_intimation",
+    "categoryLabels": {
+      "en": "Claim Deadline",
+      "hi": "क्लेम सूचना समय-सीमा",
+      "gu": "ક્લેમ જાણ સમયમર્યાદા"
+    },
+    "title": {
+      "en": "Strict Claim Intimation & Submission Deadline",
+      "hi": "क्लेम की सूचना व दस्तावेज़ जमा करने की सख्त समय-सीमा",
+      "gu": "ક્લેમની જાણ અને દસ્તાવેજ જમા કરવાની કડક સમયમર્યાદા"
+    },
+    "weight": 5,
+    "severity": "moderate",
+    "patterns": [
+      "(?:intimat(?:e|ion)|notif(?:y|ication)|inform)[^.]{0,100}?within\\s+(?:\\d+)\\s*(?:hours?|hrs?|days?)",
+      "claim\\s+documents?[^.]{0,100}?(?:submitted|filed|received)\\s+within\\s+(?:\\d+)\\s*days?",
+      "prior\\s+(?:intimation|notice)\\s+of\\s+(?:at\\s+least\\s+)?\\d+\\s*(?:hours?|days?)"
+    ],
+    "keywords": ["within 24 hours", "within 48 hours", "claim intimation", "within 15 days"],
+    "explanation": {
+      "en": "The policy mandates notifying the insurer or TPA within a tight window (commonly 24 hours for emergency admissions, 48–72 hours before planned admissions, and 15 days post-discharge for documents).",
+      "hi": "पॉलिसी के अनुसार आपात भर्ती में 24 घंटे के भीतर, तय सर्जरी से 48–72 घंटे पहले, और डिस्चार्ज के तय दिनों में दस्तावेज़ देना जरूरी है।",
+      "gu": "પોલિસી મુજબ કટોકટી દાખલાના 24 કલાકમાં, આયોજિત સર્જરીના 48–72 કલાક પહેલાં અને ડિસ્ચાર્જના નક્કી દિવસોમાં દસ્તાવેજ આપવા જરૂરી છે."
+    },
+    "claimImpact": {
+      "en": "Missing intimation windows can delay cashless approval, trigger additional scrutiny, or result in a claim denial unless you formally prove a valid reason for the delay.",
+      "hi": "समय पर सूचना न देने से कैशलेस मंज़ूरी में देरी, अतिरिक्त जांच या वैध कारण न होने पर क्लेम अस्वीकृति हो सकती है।",
+      "gu": "સમયસર જાણ ન કરવાથી કેશલેસ મંજૂરીમાં વિલંબ, વધારાની તપાસ અથવા યોગ્ય કારણ વિના ક્લેમ નામંજૂર થઈ શકે છે."
+    },
+    "recommendation": {
+      "en": "Save the insurer's 24×7 toll-free intimation helpline and email in family members' phones, and keep written acknowledgement numbers whenever you inform them.",
+      "hi": "बीमा कंपनी का 24×7 हेल्पलाइन नंबर और ईमेल परिवार के फोन में सेव रखें और सूचना देने का लिखित रेफरेंस नंबर संभालें।",
+      "gu": "વીમા કંપનીનો 24×7 હેલ્પલાઇન નંબર અને ઇમેઇલ પરિવારના ફોનમાં સેવ રાખો અને જાણ કર્યાનો લેખિત રેફરન્સ નંબર સાચવો."
+    },
+    "questionToAsk": {
+      "en": "What is the exact procedure and email address for claim intimation, and how are genuine emergency delays condoned?",
+      "hi": "क्लेम सूचना देने की सही प्रक्रिया क्या है और वास्तविक आपात देरी में छूट कैसे मिलती है?",
+      "gu": "ક્લેમની જાણ કરવાની સાચી પ્રક્રિયા શું છે અને ખરી કટોકટીમાં વિલંબ થાય તો માફી કેવી રીતે મળે છે?"
+    }
+  },
+  {
+    "id": "exclusions",
+    "category": "exclusions",
+    "categoryLabels": {
+      "en": "Exclusions",
+      "hi": "बहिष्करण (कवर से बाहर)",
+      "gu": "બાકાત (કવર બહાર)"
+    },
+    "title": {
+      "en": "Specific & Permanent Policy Exclusions",
+      "hi": "स्थायी और विशेष पॉलिसी अपवाद",
+      "gu": "કાયમી અને ચોક્કસ પોલિસી બાકાત શરતો"
+    },
+    "weight": 6,
+    "severity": "moderate",
+    "patterns": [
+      "(?:permanent(?:ly)?|standard|specific)?\\s*exclu(?:sion|ded)s?[^.]{0,140}?(?:cosmetic|dental|experimental|opd|outpatient|investigation|diagnostic|alcohol|substance|obesity|fertility|infertility|maternity|congenital|war|adventure)",
+      "shall\\s+not\\s+be\\s+liable\\s+to\\s+(?:make\\s+any\\s+payment|pay|cover)[^.]{0,140}?(?:for|in\\s+respect\\s+of)"
+    ],
+    "keywords": ["excluded", "permanent exclusions", "shall not be liable"],
+    "explanation": {
+      "en": "This section lists treatments and scenarios the insurer will never pay for—such as diagnostic-only admissions, cosmetic or dental work, OPD visits, unproven treatments, or specified conditions.",
+      "hi": "इस खंड में वे इलाज और स्थितियाँ बताई गई हैं जिनका खर्च बीमा कंपनी कभी नहीं देगी—जैसे केवल जांच के लिए भर्ती, कॉस्मेटिक/दांतों का इलाज, ओपीडी आदि।",
+      "gu": "આ વિભાગમાં એવી સારવારો અને પરિસ્થિતિઓ દર્શાવેલ છે જેનો ખર્ચ વીમા કંપની ક્યારેય નહીં ચૂકવે—જેમ કે માત્ર તપાસ માટે દાખલો, કોસ્મેટિક/દાંતની સારવાર, OPD વગેરે."
+    },
+    "claimImpact": {
+      "en": "If the primary reason for admission falls under an exclusion (even when ordered by a physician), the insurer pays ₹0 for that claim.",
+      "hi": "अगर भर्ती का मुख्य कारण अपवाद सूची में आता है, तो डॉक्टर की सलाह होने पर भी क्लेम में ₹0 मिलेंगे।",
+      "gu": "જો દાખલાનું મુખ્ય કારણ બાકાત યાદીમાં આવે છે, તો ડૉક્ટરની સલાહ હોવા છતાં ક્લેમમાં ₹0 મળશે."
+    },
+    "recommendation": {
+      "en": "Read the full permanent exclusions schedule carefully to ensure it does not exclude coverage your household actively expects (like maternity, dental, or outpatient care).",
+      "hi": "अपवादों की पूरी सूची ध्यान से पढ़ें ताकि आपके परिवार की ज़रूरी सुविधाएँ (जैसे मैटरनिटी या ओपीडी) छूटी न हों।",
+      "gu": "બાકાત યાદી ધ્યાનથી વાંચો જેથી તમારા પરિવારની જરૂરી સુવિધાઓ (જેમ કે મેટરનિટી કે OPD) બહાર ન રહી જાય."
+    },
+    "questionToAsk": {
+      "en": "Are diagnostic-only evaluations, robotic surgeries, or mental health hospitalizations covered, or do any exclusions restrict them?",
+      "hi": "क्या केवल जांच वाली भर्ती, रोबोटिक सर्जरी या मानसिक स्वास्थ्य इलाज इसमें कवर हैं या किसी अपवाद से बाहर हैं?",
+      "gu": "શું માત્ર તપાસ માટે દાખલો, રોબોટિક સર્જરી કે માનસિક આરોગ્ય સારવાર કવર છે કે કોઈ શરતથી બાકાત છે?"
+    }
+  },
+  {
+    "id": "restoration_limit",
+    "category": "restoration",
+    "categoryLabels": {
+      "en": "Restoration Limit",
+      "hi": "राशि पुनर्स्थापना शर्त",
+      "gu": "રિસ્ટોરેશન શરત"
+    },
+    "title": {
+      "en": "Conditional Sum Insured Restoration",
+      "hi": "शर्त के साथ सम इंश्योर्ड रीस्टोरेशन (रिफिल)",
+      "gu": "શરતી સમ ઇન્શ્યોર્ડ રિસ્ટોરેશન (રિફિલ)"
+    },
+    "weight": 5,
+    "severity": "moderate",
+    "patterns": [
+      "restor(?:ation|e|ed)[^.]{0,140}?(?:unrelated\\s+illness|different\\s+illness|complete\\s+exhaustion|100%\\s+exhaust|cannot\\s+be\\s+used\\s+for\\s+the\\s+same|subsequent\\s+claim|once\\s+(?:in\\s+a|per)\\s+policy\\s+year)",
+      "refill\\s+benefit[^.]{0,120}?(?:unrelated|exhaustion|same\\s+illness)"
+    ],
+    "keywords": ["restoration", "unrelated illness", "complete exhaustion"],
+    "explanation": {
+      "en": "Marketing brochures often headline '100% sum insured restoration', but this clause restricts when the refilled amount actually activates—typically only after 100% exhaustion and only for a subsequent unrelated illness.",
+      "hi": "पॉलिसी में '100% रिस्टोरेशन' बताया जाता है, लेकिन यह तभी काम करता है जब मूल राशि पूरी खत्म हो जाए और अगली भर्ती किसी अलग/असंबंधित बीमारी के लिए हो।",
+      "gu": "પોલિસીમાં '100% રિસ્ટોરેશન' દર્શાવાય છે, પરંતુ તે ત્યારે જ લાગુ પડે છે જ્યારે મૂળ રકમ 100% પૂરી થાય અને પછીની સારવાર અલગ/બિનસંબંધિત રોગ માટે હોય."
+    },
+    "claimImpact": {
+      "en": "The restored amount will NOT help pay a single large bill that exceeds your base cover, nor repeated hospitalizations for the same illness (such as cancer or cardiac care).",
+      "hi": "यह रिस्टोर राशि किसी एक बड़े बिल या एक ही बीमारी (जैसे कैंसर या हृदय रोग) के दोबारा इलाज में काम नहीं आएगी।",
+      "gu": "આ રિસ્ટોર રકમ કોઈ એક મોટા બિલ અથવા એક જ રોગ (જેમ કે કેન્સર કે હૃદયરોગ) ની ફરી સારવાર માટે ઉપયોગમાં નહીં આવે."
+    },
+    "recommendation": {
+      "en": "Do not treat conditional restoration as a substitute for an adequate base sum insured. Size your base cover for a single major hospitalization.",
+      "hi": "रिस्टोरेशन को मुख्य कवर का विकल्प न मानें। अपनी मूल बीमित राशि एक बड़े इलाज के हिसाब से चुनें।",
+      "gu": "રિસ્ટોરેશનને મુખ્ય કવરનો વિકલ્પ ન ગણો. તમારી મૂળ વીમા રકમ એક મોટી સારવાર મુજબ પસંદ કરો."
+    },
+    "questionToAsk": {
+      "en": "Does restoration trigger on partial exhaustion, and can the same insured person use it for the same illness within the same policy year?",
+      "hi": "क्या राशि आंशिक रूप से खत्म होने पर भी रिस्टोरेशन लागू होता है, और क्या वही व्यक्ति उसी बीमारी में इसका उपयोग कर सकता है?",
+      "gu": "શું રકમ અંશતઃ ખર્ચાયા પછી પણ રિસ્ટોરેશન મળે છે, અને શું એ જ વ્યક્તિ એ જ રોગ માટે તેનો ઉપયોગ કરી શકે?"
+    }
+  },
+  {
+    "id": "specified_waiting",
+    "category": "other_restriction",
+    "categoryLabels": {
+      "en": "Initial / Slow-Growing Wait",
+      "hi": "प्रारंभिक / विशेष प्रतीक्षा",
+      "gu": "પ્રારંભિક / ખાસ રાહ અવધિ"
+    },
+    "title": {
+      "en": "Initial 30-Day or Specified Disease Waiting Period",
+      "hi": "प्रारंभिक 30-दिन या विशेष बीमारियों की प्रतीक्षा अवधि",
+      "gu": "પ્રારંભિક 30-દિવસ કે ચોક્કસ રોગોની રાહ અવધિ"
+    },
+    "weight": 4,
+    "severity": "low",
+    "patterns": [
+      "(?:initial\\s+)?waiting\\s+period\\s+of\\s+(?:30|thirty)\\s*days",
+      "(?:specified|specific|slow[-\\s]?growing|listed)\\s+(?:disease|illness|procedure|ailment)s?[^.]{0,120}?(?:24\\s*months?|2\\s*years?|12\\s*months?|waiting\\s+period)"
+    ],
+    "keywords": ["30 days waiting", "specified diseases", "24 months waiting"],
+    "explanation": {
+      "en": "Even newly diagnosed conditions face an initial 30-day wait (except accidents), and named slow-growing procedures (like hernia, stones, piles, ENT, or cataract) typically carry a 24-month waiting period.",
+      "hi": "नई बीमारियों पर भी पहले 30 दिन (दुर्घटना छोड़कर) का इंतजार होता है, और हर्निया, पथरी, मोतियाबिंद जैसे इलाजों पर अक्सर 24 महीने की प्रतीक्षा अवधि होती है।",
+      "gu": "નવા રોગો માટે પણ પહેલા 30 દિવસ (અકસ્માત સિવાય) અને હર્નિયા, પથરી, મોતિયા જેવી સારવારો માટે સામાન્ય રીતે 24 મહિનાનો રાહ જોવાનો સમયગાળો હોય છે."
+    },
+    "claimImpact": {
+      "en": "Planned surgeries for listed conditions during the first two policy years are denied even if you had zero symptoms before buying the policy.",
+      "hi": "पहले दो वर्षों में सूचीबद्ध बीमारियों के ऑपरेशन का क्लेम खारिज होगा, भले ही पहले कोई लक्षण न रहे हों।",
+      "gu": "પહેલા બે વર્ષમાં યાદીમાં રહેલા રોગોની સર્જરીનો ક્લેમ નામંજૂર થશે, ભલે પહેલા કોઈ લક્ષણો ન હોય."
+    },
+    "recommendation": {
+      "en": "Check the exact list of 24-month specified illnesses and plan policy renewal continuously so waiting periods never reset.",
+      "hi": "24 महीने की सूचीबद्ध बीमारियों को देख लें और पॉलिसी समय पर रिन्यू करें ताकि प्रतीक्षा अवधि दोबारा शुरू न हो।",
+      "gu": "24 મહિનાની યાદીમાં રહેલા રોગો જોઈ લો અને પોલિસી સમયસર રિન્યૂ કરો જેથી રાહ અવધિ ફરી શરૂ ન થાય."
+    },
+    "questionToAsk": {
+      "en": "Which specific illnesses carry a 12-month or 24-month waiting period even when newly diagnosed after policy purchase?",
+      "hi": "पॉलिसी के बाद पहली बार पता चलने पर भी किन बीमारियों पर 12 या 24 महीने की प्रतीक्षा लागू होती है?",
+      "gu": "પોલિસી લીધા પછી પહેલીવાર નિદાન થાય તો પણ કયા રોગો પર 12 કે 24 મહિનાની રાહ અવધિ લાગુ પડે છે?"
+    }
+  },
+  {
+    "id": "consumables_exclusion",
+    "category": "other_restriction",
+    "categoryLabels": {
+      "en": "Non-Medical Items",
+      "hi": "गैर-चिकित्सा सामग्री",
+      "gu": "નોન-મેડિકલ વસ્તુઓ"
+    },
+    "title": {
+      "en": "Non-Payable Consumables & Administrative Items",
+      "hi": "कंज्यूमेबल्स और गैर-चिकित्सा खर्च कवर से बाहर",
+      "gu": "કન્ઝ્યુમેબલ્સ અને નોન-મેડિકલ ખર્ચ બાકાત"
+    },
+    "weight": 4,
+    "severity": "moderate",
+    "patterns": [
+      "consumables?[^.]{0,120}?(?:excluded|not\\s+(?:payable|covered)|borne\\s+by\\s+the\\s+insured|non[-\\s]?payable)",
+      "non[-\\s]?medical\\s+(?:items?|expenses?)[^.]{0,100}?(?:excluded|not\\s+covered|not\\s+payable|list\\s+i)",
+      "(?:gloves|syringes|ppe|cotton|bandages|registration\\s+charges)[^.]{0,100}?(?:excluded|not\\s+payable|deducted)"
+    ],
+    "keywords": ["consumables", "non-medical expenses", "non-payable"],
+    "explanation": {
+      "en": "Everyday hospital supplies like gloves, syringes, masks, PPE kits, surgical tape, and admission/registration charges are excluded unless you buy a consumables rider.",
+      "hi": "दस्ताने, सिरिंज, मास्क, पीपीई किट और एडमिशन चार्ज जैसी अस्पताल सामग्री कवर नहीं होती, जब तक अलग कंज्यूमेबल राइडर न लिया जाए।",
+      "gu": "ગ્લોવ્ઝ, સિરીંજ, માસ્ક, PPE કિટ અને એડમિશન ચાર્જ જેવી વસ્તુઓ અલગ કન્ઝ્યુમેબલ રાઇડર વગર કવર થતી નથી."
+    },
+    "claimImpact": {
+      "en": "Consumables commonly account for 8% to 15% of a modern surgical hospital bill and are deducted directly at settlement.",
+      "hi": "आधुनिक सर्जरी बिल का लगभग 8% से 15% हिस्सा कंज्यूमेबल्स का होता है जो सीधे कट जाता है।",
+      "gu": "આધુનિક સર્જરી બિલનો આશરે 8% થી 15% ભાગ કન્ઝ્યુમેબલ્સનો હોય છે જે સીધો કપાઈ જાય છે."
+    },
+    "recommendation": {
+      "en": "Ask for the price of a Consumables / Non-Medical Expenses add-on—it is usually affordable and avoids surprise deductions at discharge.",
+      "hi": "कंज्यूमेबल्स कवर ऐड-ऑन की कीमत पूछें—यह अक्सर कम खर्च में डिस्चार्ज पर बड़ी कटौती बचाता है।",
+      "gu": "કન્ઝ્યુમેબલ્સ કવર એડ-ઓનની કિંમત પૂછો—તે સામાન્ય રીતે ઓછા ખર્ચે ડિસ્ચાર્જ સમયે મોટી કપાત બચાવે છે."
+    },
+    "questionToAsk": {
+      "en": "Is a consumables cover rider available for List I–IV non-payable items, and how much does it add to the annual premium?",
+      "hi": "क्या नॉन-पेएबल कंज्यूमेबल्स कवर राइडर उपलब्ध है और इसका सालाना प्रीमियम कितना है?",
+      "gu": "શું નોન-પેએબલ કન્ઝ્યુમેબલ્સ કવર રાઇડર ઉપલબ્ધ છે અને તેનું વાર્ષિક પ્રીમિયમ કેટલું છે?"
+    }
+  },
+  {
+    "id": "pre_auth_network",
+    "category": "other_restriction",
+    "categoryLabels": {
+      "en": "Network & Pre-Auth",
+      "hi": "नेटवर्क और पूर्व-मंजूरी",
+      "gu": "નેટવર્ક અને પૂર્વ-મંજૂરી"
+    },
+    "title": {
+      "en": "Network Hospital & Pre-Authorization Restriction",
+      "hi": "नेटवर्क अस्पताल और पूर्व-अनुमति की शर्त",
+      "gu": "નેટવર્ક હોસ્પિટલ અને પૂર્વ-મંજૂરીની શરત"
+    },
+    "weight": 4,
+    "severity": "low",
+    "patterns": [
+      "non[-\\s]?network\\s+hospital[^.]{0,120}?(?:not\\s+covered|reimbursement\\s+only|deduction|co[-\\s]?pay|excluded|blacklisted)",
+      "cashless\\s+(?:facility|treatment)[^.]{0,120}?(?:only\\s+at\\s+network|subject\\s+to\\s+prior\\s+(?:written\\s+)?(?:approval|pre[-\\s]?authorization))",
+      "mandatory\\s+pre[-\\s]?authorization"
+    ],
+    "keywords": ["non-network hospital", "pre-authorization", "cashless only at network"],
+    "explanation": {
+      "en": "Cashless treatment requires insurer pre-authorization and is limited to empaneled network hospitals. Non-network care may require paying upfront or incur additional deductions.",
+      "hi": "कैशलेस इलाज केवल नेटवर्क अस्पतालों में पूर्व-मंजूरी के साथ मिलता है। बाहर के अस्पताल में पहले खुद पैसे भरने पड़ सकते हैं या अतिरिक्त कटौती हो सकती है।",
+      "gu": "કેશલેસ સારવાર માત્ર નેટવર્ક હોસ્પિટલોમાં પૂર્વ-મંજૂરી સાથે મળે છે. બહારની હોસ્પિટલમાં પહેલા જાતે પૈસા ચૂકવવા પડે કે વધારાની કપાત થઈ શકે."
+    },
+    "claimImpact": {
+      "en": "If your preferred neighborhood hospital leaves the network or is listed as an excluded provider, reimbursement claims may be cut or denied.",
+      "hi": "अगर आपका नजदीकी अस्पताल नेटवर्क में नहीं है या बहिष्कृत सूची में है, तो क्लेम में परेशानी या कटौती हो सकती है।",
+      "gu": "જો તમારી નજીકની હોસ્પિટલ નેટવર્કમાં ન હોય કે બાકાત યાદીમાં હોય, તો ક્લેમમાં મુશ્કેલી કે કપાત આવી શકે છે."
+    },
+    "recommendation": {
+      "en": "Verify that 2–3 trusted hospitals near your home are currently in the cashless network and not on the insurer's excluded providers list.",
+      "hi": "जाँचें कि आपके घर के पास के 2–3 भरोसेमंद अस्पताल अभी कैशलेस नेटवर्क में शामिल हैं।",
+      "gu": "તપાસો કે તમારા ઘરની નજીકની 2–3 વિશ્વસનીય હોસ્પિટલો હાલમાં કેશલેસ નેટવર્કમાં સામેલ છે."
+    },
+    "questionToAsk": {
+      "en": "Where can I check the live list of cashless network hospitals and excluded/delisted hospitals in my city?",
+      "hi": "मैं अपने शहर के कैशलेस नेटवर्क अस्पतालों और हटाए गए अस्पतालों की ताज़ा सूची कहाँ देख सकता हूँ?",
+      "gu": "હું મારા શહેરની કેશલેસ નેટવર્ક હોસ્પિટલો અને બાકાત હોસ્પિટલોની તાજી યાદી ક્યાં જોઈ શકું?"
+    }
+  }
+]

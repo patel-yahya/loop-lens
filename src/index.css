@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #070E24;
+  --color-navy-900: #0B1535;
+  --color-navy-800: #111F4A;
+  --color-navy-700: #1B2D63;
+  --color-navy-600: #2A4182;
+  --color-orange-accent: #FF702E;
+  --color-orange-hover: #E85B1C;
+  --color-blue-accent: #3675F5;
+  --color-blue-hover: #2461DF;
+  --color-canvas: #F6F8FB;
+  --color-risk-low: #16A34A;
+  --color-risk-moderate: #D97706;
+  --color-risk-high: #DC2626;
+
+  --font-display: "Plus Jakarta Sans", "Noto Sans Devanagari", "Noto Sans Gujarati", system-ui, sans-serif;
+  --font-sans: "DM Sans", "Noto Sans Devanagari", "Noto Sans Gujarati", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: #0B1535;
+    background-color: #FFFFFF;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #3675F5;
+  }
+
+  :focus-visible {
+    outline: 2px solid #3675F5;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom highlight for flagged policy source spans */
+.clause-mark-high {
+  background-color: rgba(220, 38, 38, 0.14);
+  color: #7F1D1D;
+  border-bottom: 1.5px solid #DC2626;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+
+.clause-mark-moderate {
+  background-color: rgba(217, 119, 6, 0.16);
+  color: #78350F;
+  border-bottom: 1.5px solid #D97706;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+
+.clause-mark-low {
+  background-color: rgba(54, 117, 245, 0.12);
+  color: #1E3A8A;
+  border-bottom: 1.5px solid #3675F5;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #0B1535 !important;
+  }
+}
